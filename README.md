@@ -38,3 +38,6 @@ Result: `silver_game_details.csv` has 558,658 rows with 30 columns. Which is aro
 2. Home teams won about 60% of games in the 2000s, but only about 54–55% in the COVID seasons (2019-20, 2020-21).
 3. Best all-around players by NBA Efficiency (PTS + REB + AST + STL + BLK − misses − turnovers, per game): Joel Embiid 29.5, LeBron James 29.0, Nikola Jokic 28.7.
 4. Top scorers since 2003 (points per game): Kevin Durant 27.3, LeBron James 27.1, Kobe Bryant 27.0.
+
+## Tools that were used in this Final
+MongoDB, Python, Pandas, Pymongo, Tableau, and JuypterLab
