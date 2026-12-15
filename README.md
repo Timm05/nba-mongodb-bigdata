@@ -39,5 +39,8 @@ Result: `silver_game_details.csv` has 558,658 rows with 30 columns. Which is aro
 3. Best all-around players by NBA Efficiency (PTS + REB + AST + STL + BLK − misses − turnovers, per game): Joel Embiid 29.5, LeBron James 29.0, Nikola Jokic 28.7.
 4. Top scorers since 2003 (points per game): Kevin Durant 27.3, LeBron James 27.1, Kobe Bryant 27.0.
 
+## nba_project.ipynb
+This is the notebook that contains all of the code for the analysis and the use of the medallion architecture.
+
 ## Tools that were used in this Final
 MongoDB, Python, Pandas, Pymongo, Tableau, and JuypterLab
